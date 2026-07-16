@@ -1,8 +1,8 @@
 #!/bin/bash
-# 金融产业链日报发布脚本
+# 金融产业链日报发布脚本 — 部署为 latest.html，首页自动跳转
 # 用法: bash publish.sh [日期，默认今天]
 
-export PATH="$PATH:/c/Program Files/GitHub CLI"
+export CLOUDFLARE_API_TOKEN="REDACTED"
 REPORT_DIR="C:/Users/j2834/Desktop/工作/产品/金融产业链日报"
 
 cd "$REPORT_DIR" || exit 1
@@ -16,21 +16,17 @@ if [ ! -f "$FILE" ]; then
   exit 1
 fi
 
-# 更新 index.html 文件列表
-HTML_FILES=$(ls -1 20*-金融产业链日报.html 2>/dev/null | sed 's/\.html$//' | sort | sed 's/.*/"&"/' | paste -sd, - | sed 's/^/[/; s/$/]/')
-if grep -q "const FILES" index.html 2>/dev/null; then
-  sed -i "s/const FILES = \[.*\];/const FILES = ${HTML_FILES};/" index.html
-  git add index.html
-fi
+DEPLOY_DIR="${REPORT_DIR}/.deploy-tmp"
+rm -rf "$DEPLOY_DIR"
+mkdir -p "$DEPLOY_DIR"
+cp index.html "$DEPLOY_DIR/"
+cp "$FILE" "$DEPLOY_DIR/latest.html"
 
-git add "$FILE"
-git commit -m "add ${DATE} report
+echo "📦 部署: ${FILE} → latest.html"
+wrangler pages deploy "$DEPLOY_DIR" --project-name=financial-daily-report --commit-dirty=true
 
-Co-Authored-By: Claude <noreply@anthropic.com>" || echo "⚠️ commit 可能无变化或为空"
-git push
+rm -rf "$DEPLOY_DIR"
 
 echo ""
-echo "✅ 日报 ${DATE} 已推送 GitHub"
-echo "🔗 https://github.com/zhaopjiang-debug/financial-daily-report"
-echo ""
-echo "⚠️  还需手动上传到 Cloudflare: https://dash.cloudflare.com/workers-and-pages → Pages → financial-daily-report → 上传资产"
+echo "✅ 日报已发布"
+echo "🔗 https://master.financial-daily-report.pages.dev/"
