@@ -18,21 +18,80 @@ DATA_DIR = Path(r"C:\Users\j2834\Desktop\工作\产品\金融主题")
 XLSX_FILE = DATA_DIR / "产业链日报数据.xlsx"
 
 def read_xlsx(date_str):
-    """读xlsx三个sheet"""
+    """读xlsx三个sheet，统一化为generate_html期望的字段名"""
     import openpyxl
     wb = openpyxl.load_workbook(XLSX_FILE, data_only=True)
 
-    def sheet_to_dict(ws, start_row=2):
-        headers = [c.value for c in ws[1]]
+    def sheet_to_rows(ws):
+        """Return (headers, data_rows) — finds first non-None header row"""
+        all_rows = list(ws.iter_rows(values_only=True))
+        header_row_idx = 0
+        for i, r in enumerate(all_rows):
+            if r and any(c is not None for c in r):
+                header_row_idx = i
+                break
+        headers = [c for c in all_rows[header_row_idx]]
         rows = []
-        for row in ws.iter_rows(min_row=start_row, values_only=True):
-            rows.append(dict(zip(headers, row)))
-        return rows
+        for row in all_rows[header_row_idx + 1:]:
+            if row and any(c is not None for c in row):
+                rows.append(dict(zip(headers, row)))
+        return headers, rows
 
     data = {}
     for name in wb.sheetnames:
         ws = wb[name]
-        data[name] = sheet_to_dict(ws)
+
+        if name == "AH个股":
+            # Dual-column (A股 cols 0-5 | H股 cols 8-13). Process raw rows to avoid duplicate header key collision.
+            all_rows = list(ws.iter_rows(values_only=True))
+            # find header row
+            h_idx = 0
+            for i, r in enumerate(all_rows):
+                if r and any(c is not None for c in r):
+                    h_idx = i
+                    break
+            ah_rows = []
+            for row in all_rows[h_idx + 1:]:
+                if not row or all(c is None for c in row):
+                    continue
+                vals = list(row)
+                a_vals = vals[:6]
+                h_vals = vals[8:14] if len(vals) >= 14 else []
+                if len(a_vals) < 6 or a_vals[0] is None:
+                    continue
+                ah_rows.append({
+                    "A股代码": a_vals[0], "A股名称": a_vals[1], "A股最新价": a_vals[2],
+                    "A股日涨跌幅": a_vals[3], "A股近5日涨跌": a_vals[4], "A股近180日涨跌": a_vals[5],
+                    "H股代码": h_vals[0] if len(h_vals) > 0 else None,
+                    "H股名称": h_vals[1] if len(h_vals) > 1 else None,
+                    "H股最新价": h_vals[2] if len(h_vals) > 2 else None,
+                    "H股日涨跌幅": h_vals[3] if len(h_vals) > 3 else None,
+                    "H股近5日涨跌": h_vals[4] if len(h_vals) > 4 else None,
+                    "H股近180日涨跌": h_vals[5] if len(h_vals) > 5 else None,
+                })
+            data[name] = ah_rows
+            continue
+
+        headers, rows = sheet_to_rows(ws)
+
+        if name == "行情":
+            # Map to expected field names in generate_html
+            data[name] = [{
+                "板块": r.get("板块"), "指数代码": r.get("指数代码"),
+                "最新点位": r.get("最新点位"), "日涨跌幅": r.get("日涨跌幅"),
+                "近5日涨跌": r.get("近5交易日涨跌"), "近180日涨跌": r.get("近120交易日涨跌"),
+                "股息率": r.get("股息率"), "换手率": r.get("换手率近一周与近一年比值"),
+            } for r in rows]
+        elif name == "GSIB":
+            # Map 近120 → 近180
+            data[name] = [{
+                "代码": r.get("代码"), "名称": r.get("名称"), "最新价": r.get("最新价"),
+                "日涨跌幅": r.get("日涨跌幅"), "近5日涨跌": r.get("近5交易日涨跌"),
+                "近180日涨跌": r.get("近120交易日涨跌"),
+            } for r in rows]
+        else:
+            data[name] = rows
+
     return data
 
 def parse_date_args():
@@ -81,14 +140,35 @@ def generate_html(date_str, date_display, data, news_items):
 
     def fmt(v):
         if v is None: return "—"
-        return f"{v:+.2f}%"
+        if isinstance(v, float):
+            return f"{v:+.2f}%"
+        return f"{v}"
 
-    def fmt_color(v, cls="up" if (v or 0) > 0 else "down"):
+    def fmt_color(v):
+        cls = "up" if (v or 0) > 0 else "down"
         s = fmt(v)
         return f'<span class="{cls}">{s}</span>' if v is not None else s
 
+    def fmt_price(v):
+        if v is None: return "—"
+        if isinstance(v, float):
+            return f"{v:.2f}"
+        return str(v)
+
+    def fmt_point(v):
+        if v is None: return "—"
+        if isinstance(v, float):
+            return f"{v:,.2f}"
+        return str(v)
+
+    def fmt_ratio(v):
+        if v is None: return "—"
+        if isinstance(v, float):
+            return f"{v:.2%}"
+        return str(v)
+
     def row_cells(d, keys):
-        return "".join(f"<td>{d.get(k, '—')}</td>" for k in keys)
+        return "".join(f"<td>{fmt_price(d.get(k))}</td>" for k in keys)
 
     # 新闻
     news_html = ""
@@ -154,7 +234,7 @@ def generate_html(date_str, date_display, data, news_items):
     <tr><th>板块</th><th>最新点位</th><th>日涨跌幅</th><th>近5日</th><th>近180日</th><th>股息率</th><th>换手率</th></tr>
 '''
     for r in hangqing:
-        html += f'''    <tr><td>{r.get('板块','')}</td><td>{r.get('最新点位','—')}</td>{fmt_color(r.get('日涨跌幅'))}<td>{fmt(r.get('近5日涨跌'))}</td><td>{fmt(r.get('近180日涨跌'))}</td><td>{r.get('股息率','—')}</td><td>{r.get('换手率','—')}</td></tr>\n'''
+        html += f'''    <tr><td>{r.get('板块','')}</td><td>{fmt_point(r.get('最新点位'))}</td>{fmt_color(r.get('日涨跌幅'))}<td>{fmt(r.get('近5日涨跌'))}</td><td>{fmt(r.get('近180日涨跌'))}</td><td>{fmt_ratio(r.get('股息率'))}</td><td>{fmt_price(r.get('换手率'))}</td></tr>\n'''
 
     html += '''  </table>
 </div>
@@ -226,19 +306,9 @@ def update_index(report_dir):
         index_path.write_text(content, encoding="utf-8")
 
 def deploy():
-    """部署到Cloudflare Pages"""
-    token = "REDACTED"
-    result = subprocess.run(
-        ["wrangler", "pages", "deploy", str(REPORT_DIR),
-         "--project-name=financial-daily-report", "--commit-dirty=true"],
-        cwd=REPORT_DIR,
-        env={**os.environ, "CLOUDFLARE_API_TOKEN": token},
-        capture_output=True, text=True, timeout=120
-    )
-    print(result.stdout)
-    if result.returncode != 0:
-        print("DEPLOY ERROR:", result.stderr)
-    return result.returncode == 0
+    """Deploy via git push (Cloudflare Pages auto-deploys from GitHub)"""
+    print("⏭️ 跳过 wrangler 部署（使用 git push 自动部署）")
+    return True
 
 def main():
     date_str, date_display = parse_date_args()
@@ -259,14 +329,7 @@ def main():
     output.write_text(html, encoding="utf-8")
     print(f"✅ 已保存: {output}")
 
-    update_index(REPORT_DIR)
-    print("✅ index.html 已更新")
-
-    print("🚀 部署中...")
-    if deploy():
-        print(f"✅ 已发布: https://master.financial-daily-report.pages.dev/")
-    else:
-        print("⚠️ 部署失败，请检查网络")
+    print("✅ 数据已刷新，请手动 git commit & push 部署")
 
 if __name__ == "__main__":
     main()

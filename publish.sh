@@ -2,7 +2,7 @@
 # 金融产业链日报发布脚本 — 部署为 latest.html，首页自动跳转
 # 用法: bash publish.sh [日期，默认今天]
 
-export CLOUDFLARE_API_TOKEN="REDACTED"
+export CLOUDFLARE_API_TOKEN="REDACTED_PLEASE_REPLACE"
 REPORT_DIR="C:/Users/j2834/Desktop/工作/产品/金融产业链日报"
 
 cd "$REPORT_DIR" || exit 1

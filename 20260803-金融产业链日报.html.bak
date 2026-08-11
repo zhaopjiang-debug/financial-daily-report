@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金融产业链日报 — 2026-08-03</title>
+<style>
+  :root { --red: #e74c3c; --green: #27ae60; --bg: #f5f6fa; --card: #fff; --text: #2c3e50; --muted: #7f8c8d; --border: #e0e4e8; --accent: #1a5276; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  .header { text-align: center; padding: 32px 0 24px; border-bottom: 3px solid var(--accent); margin-bottom: 24px; }
+  .header h1 { font-size: 26px; font-weight: 700; color: var(--accent); letter-spacing: 2px; }
+  .header .date { font-size: 14px; color: var(--muted); margin-top: 6px; }
+  .card { background: var(--card); border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.06); padding: 20px 24px; margin-bottom: 20px; }
+  .card h2 { font-size: 17px; font-weight: 700; color: var(--accent); border-left: 4px solid var(--accent); padding-left: 10px; margin-bottom: 16px; }
+  .card h3 { font-size: 14px; font-weight: 600; color: #555; margin: 18px 0 8px; }
+  .card h3:first-of-type { margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f0f3f8; text-align: center; padding: 7px 5px; font-weight: 600; color: #555; font-size: 12px; }
+  td { text-align: center; padding: 6px 5px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  .up { color: var(--red); font-weight: 600; }
+  .down { color: var(--green); font-weight: 600; }
+  .metric-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .metric-item { flex: 1; min-width: 140px; background: #f8f9fb; border-radius: 8px; padding: 14px 16px; text-align: center; }
+  .metric-item .label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+  .metric-item .value { font-size: 20px; font-weight: 700; color: var(--text); }
+  .metric-item .sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .news-item { padding: 10px 0; border-bottom: 1px dashed var(--border); }
+  .news-item:last-child { border-bottom: none; }
+  .news-item .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 3px; margin-right: 8px; font-weight: 600; vertical-align: middle; }
+  .tag-rate { background: #fdebd0; color: #b9770e; }
+  .tag-reg { background: #d5f5e3; color: #1e8449; }
+  .tag-company { background: #d6eaf8; color: #2471a3; }
+  .tag-earnings { background: #fadbd8; color: #c0392b; }
+  .news-item .title { font-size: 14px; font-weight: 600; }
+  .news-item .brief { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.6; }
+  .data-note { font-size: 11px; color: #bbb; margin-top: 10px; font-style: italic; text-align: right; }
+  .news-src { font-size: 11px; color: #bbb; margin-top: 4px; text-align: left; font-style: italic; }
+  .disclaimer { text-align: center; font-size: 11px; color: #bbb; padding: 20px 0 10px; border-top: 1px solid var(--border); margin-top: 8px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header"><h1>金融产业链日报</h1><div class="date">2026-08-03（周末版 · 覆盖8月1日—3日）</div></div>
+
+<div class="card">
+  <h2>一、行业行情与指标</h2>
+  <h3>行情</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">板块</th><th>指数代码</th><th>最新点位</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">银行</td><td style="color:var(--muted);font-size:12px">CI005021.WI</td><td>12,163.28</td><td class="down">-1.39%</td><td class="up">+3.17%</td><td class="up">+9.07%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">证券</td><td style="color:var(--muted);font-size:12px">CI005165.WI</td><td>8,196.74</td><td class="down">-0.15%</td><td class="down">-1.92%</td><td class="down">-7.22%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">保险</td><td style="color:var(--muted);font-size:12px">CI005166.WI</td><td>2,700.19</td><td class="down">-1.30%</td><td class="down">-0.18%</td><td class="down">-15.38%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">香港金融</td><td style="color:var(--muted);font-size:12px">HSF.HI</td><td>56,390.45</td><td class="up">+0.08%</td><td class="up">+3.54%</td><td class="up">+4.78%</td></tr>
+    </tbody>
+  </table>
+  <h3>股息率</h3>
+  <div class="metric-row">
+    <div class="metric-item"><div class="label">银行</div><div class="value">4.21%</div></div>
+    <div class="metric-item"><div class="label">证券</div><div class="value">1.99%</div></div>
+    <div class="metric-item"><div class="label">保险</div><div class="value">3.56%</div></div>
+  </div>
+  <h3>换手率（近一周 / 近一年）</h3>
+  <div class="metric-row">
+    <div class="metric-item"><div class="label">银行</div><div class="value">1.25</div><div class="sub">高于 近一年均值</div></div>
+    <div class="metric-item"><div class="label">证券</div><div class="value">0.75</div><div class="sub">≈ 近一年均值的 75%</div></div>
+    <div class="metric-item"><div class="label">保险</div><div class="value">1.06</div><div class="sub">略高于 近一年均值</div></div>
+  </div>
+  <div class="data-note">数据来源：Wind、同花顺 iFind</div>
+</div>
+
+<div class="card">
+  <h2>二、国内动态</h2>
+  <div class="news-item">
+    <span class="tag tag-rate">货币政策</span>
+    <span class="title">央行召开2026年下半年工作会议：继续实施适度宽松货币政策，明确八大重点任务</span>
+    <div class="brief">8月1日，央行召开下半年工作会议，强调继续实施好适度宽松的货币政策，综合运用并适时调整货币政策工具，保持流动性充裕，引导金融机构增强信贷投放均衡性。明确八大重点：①综合运用并适时调整货币政策工具；②保持社会综合融资成本低位运行；③坚持市场在汇率形成中的决定性作用；④持续评估完善货币政策框架；⑤用好结构性货币政策工具，加强与财政产业协同；⑥发挥好两项支持资本市场货币政策工具作用；⑦继续做好金融支持地方政府融资平台债务风险化解；⑧稳妥有序推进重点地区和重点机构风险化解。6月末社融同比+7.4%，M2同比+8.0%。</div>
+    <div class="news-src">来源：央行、东方财富、证券时报</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-reg">金融监管</span>
+    <span class="title">四部门联合发布《关于健全金融机构治理的实施意见》：22条措施，首份覆盖银证保全业态治理顶层文件</span>
+    <div class="brief">7月31日发布、8月1日公布，金融监管总局、央行、证监会、财政部联合发文，目标到2029年基本形成权责边界清晰、风险管理严格的金融机构治理机制。核心要点：①严把股东准入，构建产业资本和金融资本"防火墙"，穿透识别实际控制人，首创股东不当所得追回制度；②"关键少数"涉重大问题依法依规终身问责，严防违法违规人员"带病流动"；③差异化分类监管，大型机构侧重全集团穿透式风控，中小机构聚焦清理不规范股东；④坚持长周期考核，防止短期过度激励，严格落实绩效薪酬延期支付和追索扣回。</div>
+    <div class="news-src">来源：金融监管总局、央行、证监会、财政部、第一财经</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-earnings">业绩快报</span>
+    <span class="title">第一创业H1业绩快报：归母净利6.88亿元同比+41.67%，Q2单季环比+148%</span>
+    <div class="brief">7月31日发布快报、8月1日公告：营业总收入21.70亿元（+18.48%），归母净利6.88亿元（+41.67%），扣非净利6.85亿元（+43.78%）。总资产增至676.21亿元（较期初+17.75%）。Q2单季净利约4.91亿元环比+148%。增长主因：固定收益、证券经纪及信用、自营投资及交易等业务收入同比增长。半年报预约8月28日披露。</div>
+    <div class="news-src">来源：第一创业公告、东方财富</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-company">重点公司</span>
+    <span class="title">首批券商半年报出炉：东兴/信达双增；中金"三合一"合并主体H1归母净利或达百亿量级</span>
+    <div class="brief">东兴证券H1营收25.06亿元（+11.40%），归母净利10.25亿元（+25.13%）；信达证券H1营收24.35亿元（+19.53%），归母净利10.97亿元（+7.15%）。中金公司预告H1归母77.08~82.27亿元（+78~90%），三合一合并主体H1归母净利约98~103亿元。合并后总资产约1.12万亿元有望跻身行业前四。17家上市券商半年报业绩全部预喜，多家净利超百亿。行业整体预计H1归母净利约1425亿元（+50%）。</div>
+    <div class="news-src">来源：各公司公告、新华网、中金公司研报</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>三、A股/港股金融股涨跌前三</h2>
+  <h3>A 股当日涨幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">688318.SH</td><td>财富趋势</td><td>74.21</td><td class="up">+9.52%</td><td class="up">+7.09%</td><td class="down">-24.95%</td></tr><tr><td style="text-align:left;padding-left:12px">002647.SZ</td><td>仁东控股</td><td>9.71</td><td class="up">+7.53%</td><td class="up">+18.85%</td><td class="down">-7.96%</td></tr><tr><td style="text-align:left;padding-left:12px">600053.SH</td><td>*ST九鼎</td><td>7.36</td><td class="up">+4.25%</td><td class="up">+8.71%</td><td class="down">-67.11%</td></tr></tbody></table>
+  <h3>A 股近120交易日涨幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">002948.SZ</td><td>青岛银行</td><td>5.85</td><td class="down">-0.85%</td><td class="up">+1.39%</td><td class="up">+30.48%</td></tr><tr><td style="text-align:left;padding-left:12px">601939.SH</td><td>建设银行</td><td>10.85</td><td class="down">-1.09%</td><td class="up">+5.96%</td><td class="up">+27.10%</td></tr><tr><td style="text-align:left;padding-left:12px">600919.SH</td><td>江苏银行</td><td>11.83</td><td class="up">+0.08%</td><td class="up">+2.51%</td><td class="up">+23.21%</td></tr></tbody></table>
+  <h3>H 股当日涨幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">2691.HK</td><td>南华期货股份</td><td>7.09</td><td class="up">+5.19%</td><td class="up">+3.20%</td><td class="down">-12.57%</td></tr><tr><td style="text-align:left;padding-left:12px">1428.HK</td><td>耀才证券金融</td><td>6.40</td><td class="up">+3.56%</td><td class="down">-4.48%</td><td class="down">-30.05%</td></tr><tr><td style="text-align:left;padding-left:12px">0697.HK</td><td>首程控股</td><td>1.76</td><td class="up">+3.53%</td><td class="up">+3.53%</td><td class="down">-12.90%</td></tr></tbody></table>
+  <h3>H 股近120交易日涨幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">3698.HK</td><td>徽商银行</td><td>5.08</td><td class="down">-0.97%</td><td class="up">+3.67%</td><td class="up">+55.85%</td></tr><tr><td style="text-align:left;padding-left:12px">2356.HK</td><td>大新银行集团</td><td>15.07</td><td class="up">+0.07%</td><td class="up">+16.28%</td><td class="up">+39.23%</td></tr><tr><td style="text-align:left;padding-left:12px">0440.HK</td><td>大新金融</td><td>49.86</td><td class="up">+0.44%</td><td class="up">+15.52%</td><td class="up">+35.33%</td></tr></tbody></table>
+
+  <h3>AH 溢价</h3>
+  <div class="metric-row">
+    <div class="metric-item"><div class="label">可比对数</div><div class="value">29</div></div>
+    <div class="metric-item"><div class="label">溢价中位数</div><div class="value">39.73%</div></div>
+    <div class="metric-item"><div class="label">A溢H折家数</div><div class="value">28 / 1</div></div>
+  </div>
+  <h3>AH 溢价前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>AH溢价</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">弘业期货</td><td>001236.SZ</td><td>7.64</td><td>3678.HK</td><td>2.20</td><td class="up">+301.94%</td></tr><tr><td style="text-align:left;padding-left:12px">国联民生</td><td>601456.SH</td><td>9.01</td><td>1456.HK</td><td>3.99</td><td class="up">+161.36%</td></tr><tr><td style="text-align:left;padding-left:12px">郑州银行</td><td>002936.SZ</td><td>1.84</td><td>6196.HK</td><td>0.93</td><td class="up">+128.99%</td></tr></tbody></table>
+  <h3>AH 溢价末三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>AH溢价</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">招商银行</td><td>600036.SH</td><td>39.62</td><td>3968.HK</td><td>50.90</td><td class="down">-9.91%</td></tr><tr><td style="text-align:left;padding-left:12px">中国平安</td><td>601318.SH</td><td>54.90</td><td>2318.HK</td><td>58.65</td><td class="up">+8.34%</td></tr><tr><td style="text-align:left;padding-left:12px">交通银行</td><td>601328.SH</td><td>7.18</td><td>3328.HK</td><td>7.56</td><td class="up">+9.92%</td></tr></tbody></table>
+  <div class="data-note">A 股 125 只，H 股 62 只。港元汇率 0.864。数据来源：Wind、同花顺 iFind</div>
+</div>
+
+<div class="card">
+  <h2>四、全球系统重要性金融机构（G-SIFI）</h2>
+  <h3>整体表现（27/27）</h3>
+  <div class="metric-row">
+    <div class="metric-item"><div class="label">日涨跌幅中位数</div><div class="value" style="color:var(--red)">+0.10%</div></div>
+    <div class="metric-item"><div class="label">近5交易日涨跌幅中位数</div><div class="value" style="color:var(--red)">+1.51%</div></div>
+    <div class="metric-item"><div class="label">上涨 / 下跌 / 平家数</div><div class="value">14 / 13 / 0</div></div>
+  </div>
+  <div class="data-note">数据来源：Wind、Bloomberg</div>
+  <h3>日涨跌幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">2888.HK</td><td>渣打集团</td><td>237.60</td><td class="up">+2.86%</td><td class="up">+4.85%</td><td class="up">+21.03%</td></tr><tr><td style="text-align:left;padding-left:12px">ACA.PA</td><td>法国农业信贷银行</td><td>19.28</td><td class="up">+2.61%</td><td class="up">+6.88%</td><td class="up">+13.33%</td></tr><tr><td style="text-align:left;padding-left:12px">0005.HK</td><td>汇丰控股</td><td>168.20</td><td class="up">+2.25%</td><td class="up">+4.15%</td><td class="up">+26.26%</td></tr></tbody></table>
+  <h3>近120交易日涨跌幅前三</h3>
+  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">STT.N</td><td>道富银行(STATE STREET)</td><td>184.16</td><td class="up">+0.73%</td><td class="down">-0.03%</td><td class="up">+44.75%</td></tr><tr><td style="text-align:left;padding-left:12px">TD.N</td><td>道明银行</td><td>119.92</td><td class="up">+0.13%</td><td class="up">+0.59%</td><td class="up">+28.93%</td></tr><tr><td style="text-align:left;padding-left:12px">601939.SH</td><td>建设银行</td><td>10.85</td><td class="down">-1.09%</td><td class="up">+5.96%</td><td class="up">+27.10%</td></tr></tbody></table>
+  <h3>全球动态</h3>
+  <div class="news-item">
+    <span class="tag tag-rate">利率</span>
+    <span class="title">🇺🇸 FOMC维持利率3.50%-3.75%不变，三票反对加息25bp为2016年以来首次，9月加息概率约57%</span>
+    <div class="brief">7月FOMC以9:3维持利率不变，三位地方联储主席投反对票主张加息25bp。沃什延续"去前瞻性指引"沟通模式，既否认"暂停加息"又拒绝给出方向性信号。6月核心PCE环比-0.1%（六年首次转负）、同比3.29%。CME FedWatch显示9月加息概率约57%。2年期美债平稳但10年/30年期收益率大幅上行，2s30s利差一度走阔近20bp，市场担忧长期通胀不确定性推高长端利率。</div>
+    <div class="news-src">来源：Federal Reserve、CME FedWatch、Bloomberg</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-rate">汇率</span>
+    <span class="title">🇯🇵 日本政府与央行联合干预汇率，日元单日暴涨超3%，美财政部配合为近30年来首次</span>
+    <div class="brief">日本实施买入日元卖出美元干预，日元兑美元升至158附近，创2024年8月以来最大单日涨幅。美国财政部同步配合：纽约联储代表美财政部通过高盛和摩根士丹利执行卖出欧元买入日元交易。日本央行以8:1维持利率1%不变（31年来最高）。传导链：日元升值→套息交易平仓→全球风险资产潜在冲击。美日利差仍是日元弱势根基，若利差不收敛干预效果可能短暂。</div>
+    <div class="news-src">来源：Bloomberg、Reuters、日本央行</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-reg">金融监管</span>
+    <span class="title">🇭🇰 港交所8月3日推出5年期人民币国债期货，补齐离岸人民币利率风险管理工具链</span>
+    <div class="brief">港交所正式推出离岸市场首只以中国国债为基准的场内利率衍生品，同日实施下调港股最低上落价位第二阶段。叠加中美同步减持美债（日本三个月减持960亿至1.14万亿美元），全球资产再配置方向值得关注。人民币中间价设定低于市场预期，离岸人民币升至6.74附近创2023年2月以来新高。</div>
+    <div class="news-src">来源：HKEX、Bloomberg</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-company">重点公司</span>
+    <span class="title">中金公司"三合一"合并已获证监会受理，合并后总资产约1.12万亿有望跻身行业前四</span>
+    <div class="brief">中金公司换股吸收合并东兴证券与信达证券，换股价36.68元/股。三家H1归母净利合计约98~103亿元。战略亮点：对接中国信达AMC全国不良资产网络，打通"资产包收购—债务重组—配套融资—退出"全链条特殊资产业务。分析师预计审核周期可能拉长至1年以上。中金公司半年报预约8月29日披露。</div>
+    <div class="news-src">来源：各公司公告、经济参考报</div>
+  </div>
+</div>
+
+<div class="disclaimer">本报告仅供参考，不构成投资建议。<br>生成时间：2026-08-03</div>
+</div>
+</body>
+</html>
