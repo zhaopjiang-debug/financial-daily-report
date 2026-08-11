@@ -34,7 +34,7 @@
   .tag-reg { background: #d5f5e3; color: #1e8449; }
   .tag-company { background: #d6eaf8; color: #2471a3; }
   .tag-earnings { background: #fadbd8; color: #c0392b; }
-  .tag-gold { background: #fef9e7; color: #b7950b; }
+  .tag-market { background: #e8daef; color: #7d3c98; }
   .news-item .title { font-size: 14px; font-weight: 600; }
   .news-item .brief { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.6; }
   .data-note { font-size: 11px; color: #bbb; margin-top: 10px; font-style: italic; text-align: right; }
@@ -50,96 +50,174 @@
   <h2>一、行业行情与指标</h2>
   <h3>行情</h3>
   <table>
-    <thead><tr><th style="text-align:left;padding-left:12px">板块</th><th>指数代码</th><th>最新点位</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead>
+    <thead><tr><th style="text-align:left;padding-left:12px">板块</th><th>指数代码</th><th>最新点位</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
     <tbody>
-      <tr><td style="text-align:left;padding-left:12px;font-weight:600">银行</td><td style="color:var(--muted);font-size:12px">CI005021.WI</td><td>11,724.56</td><td class="down">-0.65%</td><td class="down">-4.94%</td><td class="up">+3.14%</td></tr>
-      <tr><td style="text-align:left;padding-left:12px;font-weight:600">证券</td><td style="color:var(--muted);font-size:12px">CI005165.WI</td><td>8,121.20</td><td class="down">-0.01%</td><td class="down">-1.07%</td><td class="down">-7.57%</td></tr>
-      <tr><td style="text-align:left;padding-left:12px;font-weight:600">保险</td><td style="color:var(--muted);font-size:12px">CI005166.WI</td><td>2,627.20</td><td class="down">-0.15%</td><td class="down">-3.97%</td><td class="down">-19.91%</td></tr>
-      <tr><td style="text-align:left;padding-left:12px;font-weight:600">香港金融</td><td style="color:var(--muted);font-size:12px">HSF.HI</td><td>54,101.24</td><td class="up">+0.05%</td><td class="down">-3.98%</td><td class="up">+2.52%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">银行</td><td style="color:var(--muted);font-size:12px">CI005021.WI</td><td>11,772.27</td><td class="up">+0.41%</td><td class="down">-3.21%</td><td class="up">+1.87%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">证券</td><td style="color:var(--muted);font-size:12px">CI005165.WI</td><td>8,151.39</td><td class="up">+0.37%</td><td class="down">-0.55%</td><td class="down">-7.50%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">保险</td><td style="color:var(--muted);font-size:12px">CI005166.WI</td><td>2,613.31</td><td class="down">-0.53%</td><td class="down">-3.22%</td><td class="down">-20.11%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">香港金融</td><td style="color:var(--muted);font-size:12px">HSF.HI</td><td>54,419.98</td><td class="up">+0.59%</td><td class="down">-3.49%</td><td class="up">+5.11%</td></tr>
     </tbody>
   </table>
   <h3>股息率</h3>
   <div class="metric-row">
-    <div class="metric-item"><div class="label">银行</div><div class="value">4.41%</div></div>
+    <div class="metric-item"><div class="label">银行</div><div class="value">4.40%</div></div>
     <div class="metric-item"><div class="label">证券</div><div class="value">2.11%</div></div>
-    <div class="metric-item"><div class="label">保险</div><div class="value">3.46%</div></div>
+    <div class="metric-item"><div class="label">保险</div><div class="value">3.50%</div></div>
   </div>
   <h3>换手率（近一周 / 近一年）</h3>
   <div class="metric-row">
-    <div class="metric-item"><div class="label">银行</div><div class="value">1.13</div><div class="sub">高于 近一年均值</div></div>
-    <div class="metric-item"><div class="label">证券</div><div class="value">0.65</div><div class="sub">≈ 近一年均值的 65%</div></div>
-    <div class="metric-item"><div class="label">保险</div><div class="value">0.98</div><div class="sub">≈ 近一年均值的 98%</div></div>
+    <div class="metric-item"><div class="label">银行</div><div class="value">1.05</div><div class="sub">略高于 近一年均值</div></div>
+    <div class="metric-item"><div class="label">证券</div><div class="value">0.63</div><div class="sub">≈ 近一年均值的 63%</div></div>
+    <div class="metric-item"><div class="label">保险</div><div class="value">0.94</div><div class="sub">≈ 近一年均值的 94%</div></div>
   </div>
-  <div class="data-note">数据来源：Wind、同花顺 iFind</div>
+  <div class="data-note">数据来源：Wind、同花顺 iFind，收盘数据 2026-08-11</div>
 </div>
 
 <div class="card">
   <h2>二、国内动态</h2>
   <div class="news-item">
-    <span class="tag tag-reg">货币政策</span>
-    <span class="title">央行印发《"十五五"改革发展规划》及9份配套方案，8-9月降准预期升温</span>
-    <div class="brief">规划核心方向：健全市场化利率形成和调控机制、发挥市场在汇率形成中的决定性作用、推进人民币国际化。配合政府债券加速发行，市场对8-9月降准预期明显升温。7月CPI同比0.5%（前值1.0%）、PPI同比3.5%（前值4.1%），通胀回落为货币政策宽松打开空间。</div>
-    <div class="news-src">来源：央行、国家统计局</div>
+    <span class="tag tag-reg">金融监管</span>
+    <span class="title">四部门联合发布《关于健全金融机构治理的实施意见》，穿透式监管大股东操纵</span>
+    <div class="brief">8月10日，金融监管总局、央行、证监会、财政部联合发布9部分22条措施。核心：①穿透式监管股权和关联交易，防范大股东操纵和内部人控制；②强化董事高管"关键少数"责任，长周期考核防短期过度激励；③实施分级分类监管，严防违法违规人员"带病流动"；④目标到2029年形成权责清晰、激励约束相容的金融机构治理机制。</div>
   </div>
   <div class="news-item">
-    <span class="tag tag-company">重点公司</span>
-    <span class="title">国联民生整合冲刺收官：民生证券减资100亿转型财富管理子公司，"一总部+多专业子公司"架构成型</span>
-    <div class="brief">8月10日晚国联民生连发多份公告：①财富管理业务无偿划转至民生证券，后者定位为财富管理子公司，固收和权益投资业务划回母公司；②民生证券注册资本从115.10亿减至15.10亿；③拟以1-2亿元自有资金回购A股（不超过13元/股）；④为民生证券提供不超过40亿元净资本担保。整合后经纪客户数从148万跃至约355万户，两融余额从77亿增至约238亿，金融产品年销售从177亿增至逾1200亿。</div>
-    <div class="news-src">来源：公司公告、证券时报、21世纪经济报道</div>
+    <span class="tag tag-rate">货币政策</span>
+    <span class="title">央行印发"十五五"改革发展规划，8-9月降准预期升温</span>
+    <div class="brief">央行印发《"十五五"改革发展规划》及9份配套行动方案，核心方向：健全市场化利率形成和调控机制、发挥市场在汇率形成中的决定性作用、推进人民币国际化。配合政府债券加速发行，市场对8-9月降准预期明显升温。外汇局同步发布国内外汇贷款新规，10月1日起施行。</div>
   </div>
+  <div class="news-item">
+    <span class="tag tag-company">证券</span>
+    <span class="title">证监会发布10项举措深化与香港合作，国泰君安国际拟私有化退市</span>
+    <div class="brief">证监会发布10项举措涵盖企业双向上市、指数和ETF产品合作、人民币国债期货、证券基金机构"走出去"等。国泰君安国际控股股东提出每股3港元（溢价44.2%）私有化方案。中信证券完成H股定增，中信金控全额认购募集160亿元用于国际化业务。</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-reg">保险监管</span>
+    <span class="title">北京金融监管局亮出保险机构蓝V账号"体检清单"，全行业合规排雷</span>
+    <div class="brief">8月10日，北京金融监管局发布《关于开展保险机构互联网营销账号合规性自查整改工作的通知》，重点排查账号租借、转让、未经授权运营等乱象，覆盖微博、微信视频号、抖音、快手、小红书等平台，全行业蓝V账号进入合规排雷期。</div>
+  </div>
+  <div class="news-src">来源：info-bridge market_digest (daily 20260810 + premarket 20260811)、公开新闻报道</div>
 </div>
 
 <div class="card">
-  <h2>三、A股/港股金融股涨跌前三</h2>
-  <h3>A 股当日涨幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">600739.SH</td><td>辽宁成大</td><td>10.89</td><td class="up">+1.59%</td><td class="down">-0.37%</td><td class="down">-10.88%</td></tr><tr><td style="text-align:left;padding-left:12px">600909.SH</td><td>华安证券</td><td>8.21</td><td class="up">+1.36%</td><td class="up">+8.31%</td><td class="up">+24.41%</td></tr><tr><td style="text-align:left;padding-left:12px">000783.SZ</td><td>长江证券</td><td>9.04</td><td class="up">+1.23%</td><td class="up">+5.48%</td><td class="up">+16.56%</td></tr></tbody></table>
-  <h3>A 股近120交易日涨幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">600909.SH</td><td>华安证券</td><td>8.21</td><td class="up">+1.36%</td><td class="up">+8.31%</td><td class="up">+24.41%</td></tr><tr><td style="text-align:left;padding-left:12px">601939.SH</td><td>建设银行</td><td>10.07</td><td class="down">-0.40%</td><td class="down">-8.20%</td><td class="up">+17.83%</td></tr><tr><td style="text-align:left;padding-left:12px">601838.SH</td><td>成都银行</td><td>17.88</td><td class="down">-0.50%</td><td class="down">-4.44%</td><td class="up">+17.00%</td></tr></tbody></table>
-  <h3>H 股当日涨幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">0165.HK</td><td>中国光大控股</td><td>6.09</td><td class="up">+3.40%</td><td class="up">+2.10%</td><td class="down">-34.94%</td></tr><tr><td style="text-align:left;padding-left:12px">1359.HK</td><td>中国信达</td><td>0.95</td><td class="up">+1.61%</td><td class="down">-4.55%</td><td class="down">-24.25%</td></tr><tr><td style="text-align:left;padding-left:12px">6099.HK</td><td>招商证券</td><td>15.26</td><td class="up">+1.60%</td><td class="up">+5.61%</td><td class="up">+7.05%</td></tr></tbody></table>
-  <h3>H 股近120交易日涨幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">3698.HK</td><td>徽商银行</td><td>4.71</td><td class="down">-2.89%</td><td class="down">-8.19%</td><td class="up">+38.91%</td></tr><tr><td style="text-align:left;padding-left:12px">0440.HK</td><td>大新金融</td><td>47.84</td><td class="down">-2.29%</td><td class="down">-3.63%</td><td class="up">+33.34%</td></tr><tr><td style="text-align:left;padding-left:12px">2356.HK</td><td>大新银行集团</td><td>14.18</td><td class="down">-1.73%</td><td class="down">-5.84%</td><td class="up">+31.83%</td></tr></tbody></table>
-  <h3>AH 溢价（29对）</h3>
+  <h2>三、A股/港股金融股</h2>
+  <h3>A股金融 — 日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">仁东控股</td><td style="color:var(--muted);font-size:12px">002647.SZ</td><td>10.49</td><td class="up">+9.96%</td><td class="up">+8.03%</td><td class="up">+16.43%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">亚联发展</td><td style="color:var(--muted);font-size:12px">002316.SZ</td><td>4.53</td><td class="up">+3.19%</td><td class="up">+8.37%</td><td class="down">-19.54%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">翠微股份</td><td style="color:var(--muted);font-size:12px">603123.SH</td><td>9.86</td><td class="up">+3.14%</td><td class="up">+8.71%</td><td class="down">-24.33%</td></tr>
+    </tbody>
+  </table>
+  <h3>A股金融 — 近120日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">华安证券</td><td style="color:var(--muted);font-size:12px">600909.SH</td><td>8.24</td><td class="up">+0.37%</td><td class="up">+7.85%</td><td class="up">+26.56%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">建设银行</td><td style="color:var(--muted);font-size:12px">601939.SH</td><td>10.13</td><td class="up">+0.60%</td><td class="down">-6.64%</td><td class="up">+17.06%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">长江证券</td><td style="color:var(--muted);font-size:12px">000783.SZ</td><td>9.02</td><td class="down">-0.22%</td><td class="up">+4.88%</td><td class="up">+17.03%</td></tr>
+    </tbody>
+  </table>
+  <h3>港股金融 — 日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">国泰君安国际</td><td style="color:var(--muted);font-size:12px">1788.HK</td><td>2.85</td><td class="up">+36.78%</td><td class="up">+36.78%</td><td class="up">+11.73%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">耀才证券金融</td><td style="color:var(--muted);font-size:12px">1428.HK</td><td>7.35</td><td class="up">+6.60%</td><td class="up">+14.77%</td><td class="down">-12.04%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">中信金融资产</td><td style="color:var(--muted);font-size:12px">2799.HK</td><td>0.62</td><td class="up">+5.13%</td><td class="up">+4.24%</td><td class="down">-27.65%</td></tr>
+    </tbody>
+  </table>
+  <h3>港股金融 — 近120日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">徽商银行</td><td style="color:var(--muted);font-size:12px">3698.HK</td><td>4.80</td><td class="up">+1.80%</td><td class="down">-5.61%</td><td class="up">+41.81%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">大新银行集团</td><td style="color:var(--muted);font-size:12px">2356.HK</td><td>14.17</td><td class="down">-0.07%</td><td class="down">-5.97%</td><td class="up">+31.97%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">大新金融</td><td style="color:var(--muted);font-size:12px">0440.HK</td><td>47.14</td><td class="down">-1.46%</td><td class="down">-5.46%</td><td class="up">+31.68%</td></tr>
+    </tbody>
+  </table>
+  <h3>AH溢价（共29对）</h3>
   <div class="metric-row">
-    <div class="metric-item"><div class="label">溢价中位数</div><div class="value" style="color:var(--red)">+40.17%</div></div>
-    <div class="metric-item"><div class="label">A溢价 / H折价</div><div class="value">28 / 1</div><div class="sub">A股贵于H股占绝大多数</div></div>
+    <div class="metric-item"><div class="label">溢价中位数</div><div class="value up">+40.61%</div></div>
+    <div class="metric-item"><div class="label">A股溢价</div><div class="value">28只</div><div class="sub">A > H</div></div>
+    <div class="metric-item"><div class="label">A股折价</div><div class="value">1只</div><div class="sub">招商银行</div></div>
   </div>
-  <h3>AH 溢价前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>A日涨跌</th><th>H日涨跌</th><th>AH溢价</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">弘业期货</td><td style="color:var(--muted);font-size:11px">001236.SZ</td><td>7.51</td><td style="color:var(--muted);font-size:11px">3678.HK</td><td>2.24</td><td class="down">-1.57%</td><td class="up">+0.22%</td><td class="up">+288.91%</td></tr><tr><td style="text-align:left;padding-left:12px">国联民生</td><td style="color:var(--muted);font-size:11px">601456.SH</td><td>8.96</td><td style="color:var(--muted);font-size:11px">1456.HK</td><td>3.97</td><td class="down">-0.11%</td><td class="down">-0.25%</td><td class="up">+161.22%</td></tr><tr><td style="text-align:left;padding-left:12px">郑州银行</td><td style="color:var(--muted);font-size:11px">002936.SZ</td><td>1.76</td><td style="color:var(--muted);font-size:11px">6196.HK</td><td>0.89</td><td class="down">-1.68%</td><td class="down">-1.11%</td><td class="up">+128.88%</td></tr></tbody></table>
-  <h3>AH 溢价末三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>A日涨跌</th><th>H日涨跌</th><th>AH溢价</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">招商银行</td><td style="color:var(--muted);font-size:11px">600036.SH</td><td>38.80</td><td style="color:var(--muted);font-size:11px">3968.HK</td><td>48.68</td><td class="down">-0.44%</td><td class="down">-0.45%</td><td class="down">-7.75%</td></tr><tr><td style="text-align:left;padding-left:12px">中国平安</td><td style="color:var(--muted);font-size:11px">601318.SH</td><td>53.38</td><td style="color:var(--muted);font-size:11px">2318.HK</td><td>57.15</td><td class="down">-0.22%</td><td class="down">-0.26%</td><td class="up">+8.11%</td></tr><tr><td style="text-align:left;padding-left:12px">交通银行</td><td style="color:var(--muted);font-size:11px">601328.SH</td><td>6.91</td><td style="color:var(--muted);font-size:11px">3328.HK</td><td>7.25</td><td class="down">-0.43%</td><td class="down">-0.62%</td><td class="up">+10.39%</td></tr></tbody></table>
-  <div class="data-note">A 股 125 只，H 股 62 只，AH 配对 29 对。汇率：1 HKD = 0.864 CNY。数据来源：Wind、同花顺 iFind</div>
+  <h3>溢价前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>AH溢价</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">弘业期货</td><td style="color:var(--muted);font-size:12px">001236.SZ</td><td>7.71</td><td style="color:var(--muted);font-size:12px">3678.HK</td><td>2.30</td><td class="up">+288.83%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">国联民生</td><td style="color:var(--muted);font-size:12px">601456.SH</td><td>8.97</td><td style="color:var(--muted);font-size:12px">1456.HK</td><td>3.98</td><td class="up">+161.18%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">光大证券</td><td style="color:var(--muted);font-size:12px">601788.SH</td><td>14.69</td><td style="color:var(--muted);font-size:12px">6178.HK</td><td>7.39</td><td class="up">+130.07%</td></tr>
+    </tbody>
+  </table>
+  <h3>溢价末三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>A股代码</th><th>A股价</th><th>H股代码</th><th>H股价</th><th>AH溢价</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">招商银行</td><td style="color:var(--muted);font-size:12px">600036.SH</td><td>38.91</td><td style="color:var(--muted);font-size:12px">3968.HK</td><td>49.00</td><td class="down">-8.09%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">中国平安</td><td style="color:var(--muted);font-size:12px">601318.SH</td><td>53.32</td><td style="color:var(--muted);font-size:12px">2318.HK</td><td>56.75</td><td class="up">+8.75%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">交通银行</td><td style="color:var(--muted);font-size:12px">601328.SH</td><td>6.90</td><td style="color:var(--muted);font-size:12px">3328.HK</td><td>7.32</td><td class="up">+9.17%</td></tr>
+    </tbody>
+  </table>
+  <div class="data-note">H股价格已按港币/人民币汇率 0.864 折算。A股125只，港股62只，AH配对29只。数据来源：Wind、同花顺 iFind</div>
 </div>
 
 <div class="card">
   <h2>四、全球系统重要性金融机构（G-SIFI）</h2>
-  <h3>整体表现（27/27）</h3>
   <div class="metric-row">
-    <div class="metric-item"><div class="label">日涨跌幅中位数</div><div class="value" style="color:var(--red)">+0.11%</div></div>
-    <div class="metric-item"><div class="label">近5交易日涨跌幅中位数</div><div class="value" style="color:var(--red)">+1.44%</div></div>
-    <div class="metric-item"><div class="label">上涨 / 下跌 / 平家数</div><div class="value">15 / 12 / 0</div></div>
+    <div class="metric-item"><div class="label">成分股数量</div><div class="value">27</div></div>
+    <div class="metric-item"><div class="label">日涨跌中位数</div><div class="value up">+0.16%</div></div>
+    <div class="metric-item"><div class="label">近5日涨跌中位数</div><div class="value up">+1.58%</div></div>
+    <div class="metric-item"><div class="label">涨 / 跌 / 平</div><div class="value">16 / 10 / 1</div></div>
   </div>
-  <div class="data-note">数据来源：Wind、Bloomberg</div>
-  <h3>日涨跌幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">UBS.N</td><td>瑞银集团(UBS)</td><td>53.76</td><td class="up">+1.74%</td><td class="up">+0.69%</td><td class="up">+28.83%</td></tr><tr><td style="text-align:left;padding-left:12px">MS.N</td><td>摩根士丹利(MORGAN STANLEY)</td><td>216.33</td><td class="up">+1.21%</td><td class="up">+3.55%</td><td class="up">+30.13%</td></tr><tr><td style="text-align:left;padding-left:12px">DB.N</td><td>德意志银行</td><td>38.06</td><td class="up">+1.14%</td><td class="up">+2.78%</td><td class="up">+7.57%</td></tr></tbody></table>
-  <h3>近120交易日涨跌幅前三</h3>
-  <table><thead><tr><th style="text-align:left;padding-left:12px">代码</th><th>名称</th><th>最新价</th><th>日涨跌幅</th><th>近5交易日涨跌</th><th>近120交易日涨跌</th></tr></thead><tbody><tr><td style="text-align:left;padding-left:12px">STT.N</td><td>道富银行(STATE STREET)</td><td>184.68</td><td class="down">-0.13%</td><td class="up">+1.02%</td><td class="up">+47.92%</td></tr><tr><td style="text-align:left;padding-left:12px">MS.N</td><td>摩根士丹利(MORGAN STANLEY)</td><td>216.33</td><td class="up">+1.21%</td><td class="up">+3.55%</td><td class="up">+30.13%</td></tr><tr><td style="text-align:left;padding-left:12px">TD.N</td><td>道明银行</td><td>121.31</td><td class="up">+0.11%</td><td class="up">+1.29%</td><td class="up">+29.46%</td></tr></tbody></table>
+  <h3>日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">法国农业信贷银行</td><td style="color:var(--muted);font-size:12px">ACA.PA</td><td>19.93</td><td class="up">+1.66%</td><td class="up">+3.40%</td><td class="up">+18.06%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">渣打集团</td><td style="color:var(--muted);font-size:12px">2888.HK</td><td>236.00</td><td class="up">+1.64%</td><td class="up">+0.01%</td><td class="up">+23.55%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">美国银行</td><td style="color:var(--muted);font-size:12px">BAC.N</td><td>63.86</td><td class="up">+1.09%</td><td class="up">+3.08%</td><td class="up">+22.84%</td></tr>
+    </tbody>
+  </table>
+  <h3>近120日涨幅前三</h3>
+  <table>
+    <thead><tr><th style="text-align:left;padding-left:12px">名称</th><th>代码</th><th>最新价</th><th>日涨跌幅</th><th>近5日涨跌</th><th>近120日涨跌</th></tr></thead>
+    <tbody>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">道富银行</td><td style="color:var(--muted);font-size:12px">STT.N</td><td>186.68</td><td class="up">+1.08%</td><td class="up">+1.37%</td><td class="up">+47.58%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">瑞银集团</td><td style="color:var(--muted);font-size:12px">UBS.N</td><td>53.96</td><td class="up">+0.37%</td><td class="up">+2.31%</td><td class="up">+30.14%</td></tr>
+      <tr><td style="text-align:left;padding-left:12px;font-weight:600">荷兰国际</td><td style="color:var(--muted);font-size:12px">ING.N</td><td>35.24</td><td class="up">+0.05%</td><td class="up">+2.20%</td><td class="up">+30.05%</td></tr>
+    </tbody>
+  </table>
   <h3>全球动态</h3>
   <div class="news-item">
-    <span class="tag tag-reg">人民币国际化</span>
-    <span class="title">🇩🇪 央行授权德意志银行担任法兰克福人民币清算行，为首家获此资格的欧洲银行</span>
-    <div class="brief">8月10日中国人民银行发布公告，授权德意志银行担任法兰克福人民币清算行，系首家获此资格的欧洲银行（此前仅中资行及星展银行获授权）。德银将作为欧洲区域枢纽，连接中国支付系统（含CIPS），为欧洲金融机构和企业提供跨境人民币清算结算服务，直接接入在岸人民币流动性与资本市场基础设施。此举标志着人民币清算行资格进一步向外资银行开放，强化中欧金融互联互通。</div>
-    <div class="news-src">来源：中国人民银行、Deutsche Bank、Xinhua</div>
+    <span class="tag tag-rate">美联储</span>
+    <span class="title">加息预期逆转：7月非农-2.3万远低预期，9月加息概率从67%降至44%</span>
+    <div class="brief">美国7月非农新增-2.3万人（预期+8万），5-6月合计下修10.3万。CME利率期货定价9月加息概率从67%降至44%，美元指数下破100，多家机构判断美联储鹰派顶点已过。市场关注8月27-29日Jackson Hole年会沃什表态。</div>
   </div>
   <div class="news-item">
-    <span class="tag tag-company">并购</span>
-    <span class="title">🇮🇹 裕信银行与德国商业银行首次就ECB监管控制变更举行正式磋商，收购进入关键阶段</span>
-    <div class="brief">8月8日裕信银行（UniCredit）CEO Orcel与德国商业银行（Commerzbank）CEO Orlopp首次正式通话，讨论ECB将Commerzbank视为UniCredit子公司后的会计、法律与风控影响。裕信目前已持有Commerzbank约48-50%股本、经济敞口近60%，ECB预计9月前裁定"有效控制"。德商银立场从"抵制"转向"促成过渡"，双方在业务范围（裕信拟裁7000人、收缩国际业务）上仍有分歧，全面合并预计不早于2029年。</div>
-    <div class="news-src">来源：ANSA、Bloomberg、Puls Biznesu</div>
+    <span class="tag tag-earnings">财报</span>
+    <span class="title">高盛、大摩H1净利润大增超40%，AI浪潮引爆美国投行业绩</span>
+    <div class="brief">美国G-SIB H1业绩：高盛净利122.6亿（+44.9%）、大摩111.5亿（+41.9%）、小摩376.5亿（+27.1%）、花旗116.2亿（+43.7%），AI资本开支和SpaceX历史性IPO（~7500亿美元）为投行收入核心驱动力。日本三大银行H1净利润增33%-48%，利率正常化红利持续释放。</div>
   </div>
+  <div class="news-item">
+    <span class="tag tag-market">黄金</span>
+    <span class="title">中国央行7月增持黄金约20吨，单月购金力度创2023年10月以来新高</span>
+    <div class="brief">中国央行连续第21个月增持黄金，7月购入约20吨为近两年最大单月增持。中国H1常规黄金进口862吨（同比+390吨），民间实物需求成为金价边际定价重要变量。黄金突破4300美元/盎司，央行购金+美元信用裂痕构成结构性支撑。</div>
+  </div>
+  <div class="news-item">
+    <span class="tag tag-company">投行</span>
+    <span class="title">中信证券完成H股定增160亿元，英伟达联合私募巨头推进5000亿美元AI融资计划</span>
+    <div class="brief">中信证券H股定增获中信金控全额认购，募资160亿用于国际化业务。英伟达据报与Apollo、Blackstone、KKR等合作推进5000亿美元AI基础设施融资计划，叠加对OpenAI约2500亿美元设备兜底承诺，金融体系对AI资本开支的信贷暴露系统性上升。</div>
+  </div>
+  <div class="news-src">来源：info-bridge market_digest (daily 20260810 + premarket 20260811)、公开财报、21世纪经济报道</div>
+  <div class="data-note">数据来源：Bloomberg、Wind，收盘数据 2026-08-11（美股为8月10日收盘价）</div>
 </div>
 
-<div class="disclaimer">本报告仅供参考，不构成投资建议。<br>生成时间：2026-08-11</div>
+<div class="disclaimer">
+  免责声明：本日报仅供内部研究参考，不构成任何投资建议。数据来源于公开信息，不保证完整性和准确性。<br>
+  生成时间：2026-08-11 12:00 CST &nbsp;|&nbsp; 数据截止：2026-08-11 收盘
+</div>
 </div>
 </body>
 </html>
